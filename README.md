@@ -180,7 +180,7 @@
     <tr>
       <td>
         <a href="https://github.com/Ilyass123-Ng/ton-projet-1" target="_blank" rel="noopener noreferrer">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ilyass123-Ng&repo=ton-projet-1&theme=radical&hide_border=true&bg_color=00000000&title_color=7F00FF&text_color=ffffff" alt="Project 1" />
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ilyass123-Ng&repo=Prayer-Times&theme=radical&hide_border=true&bg_color=00000000&title_color=7F00FF&text_color=ffffff" alt="Project 1" />
         </a>
       </td>
       <td>
