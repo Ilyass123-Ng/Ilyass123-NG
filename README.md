@@ -115,14 +115,20 @@
 
 <div align="center">
   <!-- Streak Stats -->
-  <a href="https://git.io/streak-stats" target="_blank" rel="noopener noreferrer">
-    <img src="https://streak-stats.demolab.com?user=Ilyass123-Ng&theme=radical&hide_border=true&background=00000000&stroke=7F00FF&ring=7F00FF&fire=7F00FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=7F00FF&sideLabels=FFFFFF&dates=AAAAAA" height="180" alt="GitHub streak stats" />
-  </a>
+<div align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Ilyass123-Ng&theme=dark&background=0D1117&hide_border=true&cache_seconds=86400"
+    alt="GitHub Streak"
+  />
+</div>
+
+
   
   <!-- Top Languages -->
   <a href="https://github.com/Ilyass123-Ng" target="_blank" rel="noopener noreferrer">
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ilyass123-Ng&layout=compact&theme=radical&hide_border=true&bg_color=00000000&title_color=7F00FF&text_color=ffffff" height="180" alt="Top languages" />
   </a>
+    
 </div>
 
 <!-- Activity Graph -->
