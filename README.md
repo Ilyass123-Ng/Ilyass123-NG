@@ -185,19 +185,19 @@
       </td>
       <td>
         <a href="https://github.com/Ilyass123-Ng/ton-projet-2" target="_blank" rel="noopener noreferrer">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ilyass123-Ng&repo=ton-projet-2&theme=radical&hide_border=true&bg_color=00000000&title_color=7F00FF&text_color=ffffff" alt="Project 2" />
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ilyass123-Ng&repo=clinique-dentist&theme=radical&hide_border=true&bg_color=00000000&title_color=7F00FF&text_color=ffffff" alt="Project 2" />
         </a>
       </td>
     </tr>
     <tr>
       <td>
         <a href="https://github.com/Ilyass123-Ng/ton-projet-3" target="_blank" rel="noopener noreferrer">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ilyass123-Ng&repo=ton-projet-3&theme=radical&hide_border=true&bg_color=00000000&title_color=7F00FF&text_color=ffffff" alt="Project 3" />
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ilyass123-Ng&repo=liste-produits&theme=radical&hide_border=true&bg_color=00000000&title_color=7F00FF&text_color=ffffff" alt="Project 3" />
         </a>
       </td>
       <td>
         <a href="https://github.com/Ilyass123-Ng/ton-projet-4" target="_blank" rel="noopener noreferrer">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ilyass123-Ng&repo=ton-projet-4&theme=radical&hide_border=true&bg_color=00000000&title_color=7F00FF&text_color=ffffff" alt="Project 4" />
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ilyass123-Ng&repo=movies-api&theme=radical&hide_border=true&bg_color=00000000&title_color=7F00FF&text_color=ffffff" alt="Project 4" />
         </a>
       </td>
     </tr>
