@@ -1,25 +1,57 @@
-<!-- =========================
-      HERO SECTION
-========================== -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Hi+👋+I'm+Ilyas+Ennajy;Software+Developer+⚔️;Full-Stack+Engineer;Problem+Solver;Code+Artisan" alt="Typing animation" />
+  <img
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&center=true&vCenter=true&width=600&lines=Hi+👋+I'm+Ilyas+Ennajy;Software+Developer+⚔️;Full-Stack+Engineer;Problem+Solver;Code+Artisan"
+    alt="Typing animation"
+  />
 </div>
 
 <p align="center">
-  <a href="https://github.com/Ilyass123-Ng" target="_blank">
-    <img src="https://komarev.com/ghpvc/?username=Ilyass123-Ng&style=flat-square&label=PROFILE+VIEWS&color=7F00FF" alt="Profile views" />
+  <a href="https://github.com/Ilyass123-Ng" target="_blank" rel="noopener noreferrer">
+    <img
+      src="https://komarev.com/ghpvc/?username=Ilyass123-Ng&style=flat-square&label=PROFILE+VIEWS&color=7F00FF"
+      alt="Profile views"
+    />
   </a>
-  <a href="https://github.com/Ilyass123-Ng?tab=followers" target="_blank">
-    <img src="https://img.shields.io/github/followers/Ilyass123-Ng?style=flat-square&label=FOLLOWERS&color=7F00FF" alt="GitHub followers" />
+  <a href="https://github.com/Ilyass123-Ng?tab=followers" target="_blank" rel="noopener noreferrer">
+    <img
+      src="https://img.shields.io/github/followers/Ilyass123-Ng?style=flat-square&label=FOLLOWERS&color=7F00FF"
+      alt="GitHub followers"
+    />
   </a>
-  <a href="https://github.com/Ilyass123-Ng?tab=repositories" target="_blank">
-    <img src="https://custom-icon-badges.demolab.com/badge/OPEN%20SOURCE-REPOS-7F00FF?style=flat-square&logo=repo" alt="Open source repos" />
+  <a href="https://github.com/Ilyass123-Ng?tab=repositories" target="_blank" rel="noopener noreferrer">
+    <img
+      src="https://custom-icon-badges.demolab.com/badge/OPEN%20SOURCE-REPOS-7F00FF?style=flat-square&logo=repo"
+      alt="Open source repositories"
+    />
   </a>
 </p>
 
+<br />
+
 <div align="center">
-  <img height="120" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYTNqd3l5cGRicmFlaG5mZ3BvN2JqMnN4enplNWU1OW15aHh4czdxbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/HscDLzkO8E2mg/giphy.gif" alt="Coding animation" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Ilyass123-Ng&show_icons=true&include_all_commits=true&count_private=true&theme=dracula"
+    height="150"
+    alt="GitHub stats"
+  />
 </div>
+</br>
+<div align="center">
+  <img align="center"
+    src="https://github-readme-stats.vercel.app/api/top-langs?username=Ilyass123-Ng&layout=compact&langs_count=5&theme=dracula"
+    height="150"
+    alt="Top languages"
+  />
+
+
+
+
+<img align="right" height="150" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHZ4aXdyYzMyZWtrMW5iM2h5czlqanY3ZTZieXFpdzUwYnczM2lkaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/78XCFBGOlS6keY1Bil/giphy.gif"  />
+</div>
+
+
+
+
 
 <!-- =========================
       ABOUT ME
@@ -125,9 +157,7 @@
 
   
   <!-- Top Languages -->
-  <a href="https://github.com/Ilyass123-Ng" target="_blank" rel="noopener noreferrer">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ilyass123-Ng&layout=compact&theme=radical&hide_border=true&bg_color=00000000&title_color=7F00FF&text_color=ffffff" height="180" alt="Top languages" />
-  </a>
+ 
     
 </div>
 
@@ -198,7 +228,7 @@
     <tr>
       <td>
         <a href="https://github.com/Ilyass123-Ng/ton-projet-3" target="_blank" rel="noopener noreferrer">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ilyass123-Ng&repo=liste-produits&theme=radical&hide_border=true&bg_color=00000000&title_color=7F00FF&text_color=ffffff" alt="Project 3" />
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ilyass123-Ng&repo=Booking-Hotels&theme=radical&hide_border=true&bg_color=00000000&title_color=7F00FF&text_color=ffffff" alt="Project 3" />
         </a>
       </td>
       <td>
